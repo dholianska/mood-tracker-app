@@ -1,0 +1,44 @@
+@import "tailwindcss";
+
+/* Налаштування нашої базової палітри */
+@theme {
+  --color-bg-cream: #F7F4EB;
+  --color-paper-light: #FBF9F4;
+  --color-cozy-brown: #4A3728;
+  --color-cozy-muted: #8C7662;
+  
+  --color-mood-happy: #F3C641;
+  --color-mood-okay: #D7C7B0;
+  --color-mood-sad: #D96B52;
+  --color-mood-angry: #E5A647;
+}
+
+/* Окремі класи для перемикання тем */
+.theme-cream {
+  --theme-bg: #F7F4EB;
+  --theme-paper: #FBF9F4;
+  --theme-text: #4A3728;
+}
+
+.theme-forest {
+  --theme-bg: #E8EFE9;
+  --theme-paper: #F4F7F5;
+  --theme-text: #2D3E33;
+}
+
+.theme-lavender {
+  --theme-bg: #EFEBF7;
+  --theme-paper: #F6F4FB;
+  --theme-text: #382D4A;
+}
+
+@layer base {
+  body {
+    background-color: #F7F4EB;
+    color: #4A3728;
+    font-family: 'Comfortaa', sans-serif;
+    margin: 0;
+    padding: 0;
+    transition: background-color 0.3s ease;
+  }
+}
